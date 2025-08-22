@@ -3,7 +3,7 @@
 Creating a themepark:
 Contact a Staffmember of SageMC
 
-<img width="1920" height="1080" alt="2025-08-22_20 38 45" src="https://github.com/user-attachments/assets/93542c98-0135-4d21-bed0-cea7acb95f80" />
+<img width="1920" height="500" alt="2025-08-22_20 38 45" src="https://github.com/user-attachments/assets/93542c98-0135-4d21-bed0-cea7acb95f80" />
 
 
 ##  Terms and Conditions – SageMC ThemePark Servers

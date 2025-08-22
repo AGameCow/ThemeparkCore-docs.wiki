@@ -6,7 +6,7 @@ Contact a Staffmember of SageMC
 <img width="1920" height="500" alt="2025-08-22_20 38 45" src="https://github.com/user-attachments/assets/93542c98-0135-4d21-bed0-cea7acb95f80" />
 
 
-##  Terms and Conditions – SageMC ThemePark Servers
+#  Terms and Conditions – SageMC ThemePark Servers
 Version 1.0 –17/08/2025
 
 These Terms and Conditions apply to the use of ThemePark Servers provided by SageMC and form an integral part of every agreement between SageMC and the customer (“Client”).

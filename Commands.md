@@ -24,6 +24,7 @@ Running this command give you the ability to create displayboards containing rid
 This command will spawn a textdisplay on the players location. You can modify the position or scale with /eas give.
 You can edit the text on the display with the **/tagset [name]** command. 
 
+## /tagset [name]
 Tip: Put the /tagset command in a command_block to manipulate the text automaticly.
 
 <img width="192" height="108" alt="2025-08-22_21 06 18" src="https://github.com/user-attachments/assets/1b537bd1-6b56-4860-ab39-57c6dad23659" /> This textdisplay will spawn after running **/tagcreate [name]**

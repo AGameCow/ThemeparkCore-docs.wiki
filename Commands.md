@@ -1,9 +1,9 @@
-## /setprefix [prefix]
+### /setprefix [prefix]
 <img width="203" height="22" alt="setprefix" src="https://github.com/user-attachments/assets/57f31eb9-79ad-4792-9ca2-ed8d8bab0c7d" />
 
 Use this command to change the general prefix of your themepark.
 
-## /rank [playername]
+### /rank [playername]
 <img width="202" height="25" alt="rankplayername" src="https://github.com/user-attachments/assets/6ac07446-0c2f-405e-b199-9f55b5cfc49b" />
 
 Use this command to change the rank of a player. You can use the GUI to select the correct rank.
@@ -15,7 +15,7 @@ This will lead you to a web window. You can edit ranks in the themepark track. T
 be found under "tracks". If you add or remove a group and apply its settings. This will be updated to 
 your themepark instantly.
 
-## /tagcreate [name]
+### /tagcreate [name]
 <img width="190" height="21" alt="tagcreate" src="https://github.com/user-attachments/assets/79e2fdde-a9f5-45dd-8bf3-599b0d6f2bc4" />
 
 Running this command give you the ability to create displayboards containing ride info.
@@ -39,34 +39,34 @@ You are able to setup multiple entrances and select one for the main spawn.
 On-join:
 A player is positioned to the main entrance of the themepark.
 
-**/setentrance**
+# /setentrance
 
 <img width="217" height="26" alt="setentrance" src="https://github.com/user-attachments/assets/e6aede39-258e-4c66-ab43-222a17dfe728" />
 
 Run this command to create an entrance-point at your location.
 This command does not support color-codes and should be carefully placed.
 
-**/delentrance**
+# /delentrance
 
 <img width="213" height="27" alt="delentrance" src="https://github.com/user-attachments/assets/3256dccf-a851-4d78-b692-acbce802d6b3" />
 
 Run this command to delete an existing entrance.
 
-**/entrance [name]**
+# /entrance [name]
 
 <img width="182" height="23" alt="entrance tp" src="https://github.com/user-attachments/assets/da0888b0-f6c0-4bb5-be3b-e1ab876589b1" />
 
 Every player that visits your themepark is able to run this command.
 This command is used to teleport to existing entrances.
 
-**/entrance setmain [name]**
+# /entrance setmain [name]
 
 <img width="263" height="25" alt="entrance setmain" src="https://github.com/user-attachments/assets/9b87d500-1ef3-46f0-883c-ed4747c45f6c" />
 
 Use this command to change the main entrance of your park. You need to create an entrance before executing this command.
 You can check what your main entrance is with /entrance list
 
-**/entrance list**
+# /entrance list
 
 <img width="150" height="20" alt="entrance list" src="https://github.com/user-attachments/assets/dfbc0e42-fc31-4c90-94d3-d37a61da43d1" />
 

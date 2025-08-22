@@ -1,4 +1,4 @@
-### SageMC Themepark Documentations
+# SageMC Themepark Documentations
 
 Creating a themepark:
 Contact a Staffmember of SageMC

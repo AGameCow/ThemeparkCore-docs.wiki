@@ -30,6 +30,11 @@ This is a TrainCarts extension that allows you to update the ridecounter.
 
 The sign will always increase a Ridecounter by 1
 
-<img width="140" height="165" alt="yes" src="https://github.com/user-attachments/assets/c5837503-25f6-449f-862e-22b0e07ff34c" />
+<img width="130" height="165" alt="yes" src="https://github.com/user-attachments/assets/c5837503-25f6-449f-862e-22b0e07ff34c" />
 
+Note: This signs needs to be powered. You can do with on a sign itself.
+Use [!train] or [+train]. You can use the 4th line to continue the name
+of the ride if it doesn't fit.
 
+Or you can do it by a redstone signal. This option is often used for flatrides. This is
+because flatrides doesnt run on a track.

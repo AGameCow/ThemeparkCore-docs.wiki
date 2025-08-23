@@ -98,7 +98,7 @@ When the player rightclicks the item, the player will eat it.
 
 permission: tpc.builder
 
-### /shop addregister (name) x y z
+## /shop addregister (name) x y z
 
 <img width="386" height="22" alt="shop addregister" src="https://github.com/user-attachments/assets/ff05f701-aa58-40fc-95a8-676cddb3a2df" />
 
@@ -118,7 +118,7 @@ items.
 
 permission: tpc.builder
 
-### /shop resetregisters (name)
+## /shop resetregisters (name)
 <img width="272" height="25" alt="shop resetregister" src="https://github.com/user-attachments/assets/3478b02d-e841-48a6-8e83-412484502984" />
 
 When executing this command all registers of the named shop will be removed.

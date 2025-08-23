@@ -41,4 +41,4 @@ because flatrides doesnt run on a track.
 
 Ridecounters are shown in the attraction menu.
 
-<img width="701" height="506" alt="yes" src="https://github.com/user-attachments/assets/ac3126d4-ffc6-41c9-9e6c-8ee718edc0eb" />
+<img width="601" height="406" alt="yes" src="https://github.com/user-attachments/assets/ac3126d4-ffc6-41c9-9e6c-8ee718edc0eb" />

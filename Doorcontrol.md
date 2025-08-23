@@ -5,7 +5,7 @@ ranks to go through.
 
 ## Command:
 
-### /doorcontrol
+/doorcontrol
 
 <img width="138" height="25" alt="doorcontrol" src="https://github.com/user-attachments/assets/4d8eef6d-1d43-4ab6-892a-e3094aa91f10" />
 

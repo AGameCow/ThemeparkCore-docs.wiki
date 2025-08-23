@@ -54,6 +54,7 @@ Note: If you just put in the item, you have to re-open the menu first.
 
 <img width="433" height="33" alt="lol" src="https://github.com/user-attachments/assets/92f6e7a8-a051-45de-a79d-bb1a1a6cabb9" />
 
+permission: tpc.builder
 
 ### Changing the category.
 
@@ -95,6 +96,8 @@ When the player rightclicks the item, the player will eat it.
 
 **The fooditem is the only item that can be bought multiple times!**
 
+permission: tpc.builder
+
 ### /shop addregister (name) x y z
 
 <img width="386" height="22" alt="shop addregister" src="https://github.com/user-attachments/assets/ff05f701-aa58-40fc-95a8-676cddb3a2df" />
@@ -110,7 +113,17 @@ Example:
 
 I ran a command that puts the register at the location of the red circle.
 Whenever a player rightclicks the skull at the register table, the shop will open letting people buy it contents.
+You can also make multiple registers for the same shop. So when you have multiple stands, you don't have to make multiple shops containing the same
+items.
 
+permission: tpc.builder
+
+### /shop resetregisters (name)
+<img width="272" height="25" alt="shop resetregister" src="https://github.com/user-attachments/assets/3478b02d-e841-48a6-8e83-412484502984" />
+
+When executing this command all registers of the named shop will be removed.
+
+permission: tpc.builder
 
 
 

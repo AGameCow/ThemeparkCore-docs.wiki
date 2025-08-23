@@ -38,3 +38,7 @@ of the ride if it doesn't fit.
 
 Or you can do it by a redstone signal. This option is often used for flatrides. This is
 because flatrides doesnt run on a track.
+
+Ridecounters are shown in the attraction menu.
+
+<img width="701" height="506" alt="yes" src="https://github.com/user-attachments/assets/ac3126d4-ffc6-41c9-9e6c-8ee718edc0eb" />

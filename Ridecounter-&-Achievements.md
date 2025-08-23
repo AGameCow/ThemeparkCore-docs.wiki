@@ -30,6 +30,6 @@ This is a TrainCarts extension that allows you to update the ridecounter.
 
 The sign will always increase a Ridecounter by 1
 
-<img width="110" height="165" alt="yes" src="https://github.com/user-attachments/assets/c5837503-25f6-449f-862e-22b0e07ff34c" />
+<img width="110" height="265" alt="yes" src="https://github.com/user-attachments/assets/c5837503-25f6-449f-862e-22b0e07ff34c" />
 
 

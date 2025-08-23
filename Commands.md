@@ -5,6 +5,8 @@
 
 Use this command to change the general prefix of your themepark.
 
+permission: permission: tpc.director
+
 ## /rank [playername]
 <img width="202" height="25" alt="rankplayername" src="https://github.com/user-attachments/assets/6ac07446-0c2f-405e-b199-9f55b5cfc49b" />
 
@@ -17,12 +19,16 @@ This will lead you to a web window. You can edit ranks in the themepark track. T
 be found under "tracks". If you add or remove a group and apply its settings. This will be updated to 
 your themepark instantly.
 
+permission: tpc.director
+
 ## /tagcreate [name]
 <img width="190" height="21" alt="tagcreate" src="https://github.com/user-attachments/assets/79e2fdde-a9f5-45dd-8bf3-599b0d6f2bc4" />
 
 Running this command give you the ability to create displayboards containing ride info.
 This command will spawn a textdisplay on the players location. You can modify the position or scale with /eas give.
 You can edit the text on the display with the **/tagset [name]** command. 
+
+permission: tpc.builder
 
 ## /tagset [name]
 Tip: Put the /tagset command in a command_block to manipulate the text automaticly.
@@ -34,6 +40,7 @@ Manipulating a tag
 
 <img width="192" height="108" alt="2025-08-22_21 06 33" src="https://github.com/user-attachments/assets/759fc2f1-467d-4fa1-ab59-4d52be020b0a" /> This textdisplay will show the player or command_block's input.
 
+permission: tpc.builder
 
 
 

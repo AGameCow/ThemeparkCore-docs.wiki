@@ -3,9 +3,7 @@
 DoorControl grants you the ability to edit the permissions of certain doors. Allowing specific
 ranks to go through.
 
-## Command:
-
-/doorcontrol
+## /doorcontrol
 
 <img width="138" height="25" alt="doorcontrol" src="https://github.com/user-attachments/assets/4d8eef6d-1d43-4ab6-892a-e3094aa91f10" />
 
@@ -25,12 +23,12 @@ This gives you the ability to prevent Visitors from walking into backstage area'
 
 A very important feature is the redstone torch on slot 9.
 
-### Autoclose
+## Autoclose
 When this mode is turned on, an opened door will automatically close three seconds after it has been opened.
 When the mode is turned off, nothing happens to the door.
 
 <img width="413" height="262" alt="yes" src="https://github.com/user-attachments/assets/53e30dda-606a-4e67-abf2-406b0e85f35c" />
 
-### Extra note:
+## Extra note:
 
 You need to select your own group to destroy, open or walk through a door, even when you have operator. 

@@ -5,7 +5,7 @@
 
 Use this command to change the general prefix of your themepark.
 
-permission: permission: tpc.director
+permission: tpc.director
 
 ## /rank [playername]
 <img width="202" height="25" alt="rankplayername" src="https://github.com/user-attachments/assets/6ac07446-0c2f-405e-b199-9f55b5cfc49b" />

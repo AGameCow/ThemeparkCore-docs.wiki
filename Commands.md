@@ -42,7 +42,19 @@ Manipulating a tag
 
 permission: tpc.builder
 
+## /resourcepack setlink
+<img width="287" height="22" alt="setlink" src="https://github.com/user-attachments/assets/cf209bfb-5002-46f2-a358-41386c2cf1ba" />
 
+This command allow you to add a server-resourcepack to your themepark.
+Note: This link needs to be a direct link to your pack.
 
+permission: tpc.architect
 
+## /resourcepack force
+<img width="302" height="72" alt="resourcepack force" src="https://github.com/user-attachments/assets/35694cab-c513-420a-b363-f5489e93792e" />
 
+This command allows to you toggle force mode.
+Force mode will force a resourcepack to a minecraft client. If the player denies the pack, the player will be kicked
+out of your themepark.
+
+permission: tpc.architect

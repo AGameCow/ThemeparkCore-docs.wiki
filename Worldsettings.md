@@ -29,10 +29,10 @@ This is the list of settings loaded on start-up:
        - Destroyall trains
        - Killall minecarts
 
-      entity-tracking-range:
-        players: 48
-        animals: 48
-        monsters: 48
-        misc: 128
-        display: 128
-        other: 128
+      ## entity-tracking-range:
+         players: 48
+         animals: 48
+         monsters: 48
+         misc: 128
+         display: 128
+         other: 128

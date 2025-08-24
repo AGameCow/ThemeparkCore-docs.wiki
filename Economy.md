@@ -4,9 +4,10 @@ Economy is used for shops and future expansions.
 There are multiple ways of a visitor earning money.
 
 **Ways of a player earning money:**
+- Riding Attractions
 - Achievements
 - Onlinetime (Soon)
-- Ridecounter (Soon)
+
 
 **Ways of a player losing money:**
 - Shops

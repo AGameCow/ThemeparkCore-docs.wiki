@@ -56,7 +56,7 @@ You can now click on a different configured sign and then link its status to the
 ### Auto reset:
 <img width="564" height="195" alt="image" src="https://github.com/user-attachments/assets/1d54ee40-72e0-418d-a2b2-270328e7fbf8" />
 
-No idea how this works..
+When this is enabled, if the rules are not met, the setblock is switched back to output an inactive signal. This ensures that if a sign is switched off, the output is also switched off.
 
 
 

@@ -211,18 +211,24 @@ Sign B:
 Situation A:
 Sign-A = OFF & Sign-B = OFF
 
-<img width="1426" height="765" alt="1" src="https://github.com/user-attachments/assets/e77bd57f-1927-4c84-8389-1a1b86dc2845" />
+Player is able to control both.
+
+<img width="350" height="170" alt="1" src="https://github.com/user-attachments/assets/e77bd57f-1927-4c84-8389-1a1b86dc2845" />
 
 
 Situation B:
 Sign-A = OFF & Sign-B = ON
 
-<img width="1443" height="759" alt="2" src="https://github.com/user-attachments/assets/c97666ce-9214-40e3-b8d2-effc49210eab" />
+As the doors are open. The player can't turn on the show.
+
+<img width="350" height="170" alt="2" src="https://github.com/user-attachments/assets/c97666ce-9214-40e3-b8d2-effc49210eab" />
 
 
 Situation C:
 Sign-A = ON & Sign-B = OFF
 
-<img width="1419" height="760" alt="3" src="https://github.com/user-attachments/assets/46c28f36-5be2-4e6a-a652-bcf1f208fc5f" />
+As the show is running. The player can't open the doors.
+
+<img width="350" height="170" alt="3" src="https://github.com/user-attachments/assets/46c28f36-5be2-4e6a-a652-bcf1f208fc5f" />
 
 

@@ -88,3 +88,15 @@ Executing this command will allow you to set its position.
 
 Executing this command can strip away all achievements of a player. You can use this command to
 test all of your achievements before making your themepark public.
+
+# Setting up achievements for your rides.
+
+If you want to grant a player an achievement after riding a specific ride. You can use the achievement sign.
+The sign needs redstone power for it to work. So put [!train] or [+train] in the sign or activate it manually.
+
+The manually activation with redstone comes in handy for flatrides, you want to grant the achievement at the end of the ride so just give it a
+redstone pulse before the ride ends.
+
+The sign:
+
+<img width="588" height="618" alt="yes" src="https://github.com/user-attachments/assets/ff06cbb5-2bb6-4837-ac96-f52e3a82d4a5" />

@@ -22,7 +22,8 @@ This will give you something with text in your screen, no idea what, Mike needs 
 
 You'll now receive a message asking you to click on a block. Right-click on the block you want to control. Once you click on the block, it's connected, and 
 the chat will indicate that the "setblock" location has been saved.
-<img width="953" height="492" alt="image" src="https://github.com/user-attachments/assets/3b11c8f7-316c-4423-90fc-21196b1e6e47" />
+
+<img width="476" height="246" alt="image" src="https://github.com/user-attachments/assets/3b11c8f7-316c-4423-90fc-21196b1e6e47" />
 
 ### Type:
 <img width="287" height="195" alt="image" src="https://github.com/user-attachments/assets/0aaf40c1-cf2e-4134-9832-a4d97bff2c56" />
@@ -47,13 +48,13 @@ You can also add text here if you want to block the sign from functioning. For e
 
 ### Rules:
 **Add rule ON/OFF:**
-<img width="781" height="386" alt="image" src="https://github.com/user-attachments/assets/354db745-cae2-49f6-bac9-18859c7a9498" />
-<img width="815" height="381" alt="image" src="https://github.com/user-attachments/assets/370d5e18-b24e-4e11-9d7e-17ec79c3c164" />
+<img width="390" height="193" alt="image" src="https://github.com/user-attachments/assets/354db745-cae2-49f6-bac9-18859c7a9498" />
+<img width="407" height="190" alt="image" src="https://github.com/user-attachments/assets/370d5e18-b24e-4e11-9d7e-17ec79c3c164" />
 
 You can now click on a different configured sign and then link its status to the observation. When you select "On," the other sign must be set to the same status as it currently is. If it's denied, the sign must be the incorrect value of what you set to allow it.
 
 ### Auto reset:
-<img width="1128" height="390" alt="image" src="https://github.com/user-attachments/assets/1d54ee40-72e0-418d-a2b2-270328e7fbf8" />
+<img width="282" height="195" alt="image" src="https://github.com/user-attachments/assets/1d54ee40-72e0-418d-a2b2-270328e7fbf8" />
 
 No idea how this works..
 

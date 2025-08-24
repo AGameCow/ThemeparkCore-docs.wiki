@@ -25,6 +25,7 @@ permission: tpc.builder
 <img width="226" height="26" alt="cs rulelist" src="https://github.com/user-attachments/assets/20fb5426-007b-43a3-96fc-5a3888aab19c" />
 
 Right-click a sign after running this commands. This will show you a list of the required conditions to activate the sign.
+In the rulelist you can check and delete applied rules to the sign.
 
 permission: tpc.builder
 

@@ -67,7 +67,7 @@ This will change the icon to the item in your hand.
 permission: tpc.builder
 
 ### /tpc backpack seticon hand
-![Uploading seticon backpack.png…]()
+<img width="287" height="25" alt="seticon backpack" src="https://github.com/user-attachments/assets/899fc5af-885e-4a4b-ab7a-9adbb085e84a" />
 
 Executing this command will result into the change of the icon for backpack in the main menu.
 This will change the icon to the item in your hand.

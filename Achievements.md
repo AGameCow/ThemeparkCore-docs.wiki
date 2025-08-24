@@ -99,4 +99,4 @@ redstone pulse before the ride ends.
 
 The sign:
 
-<img width="588" height="618" alt="yes" src="https://github.com/user-attachments/assets/ff06cbb5-2bb6-4837-ac96-f52e3a82d4a5" />
+<img width="188" height="218" alt="yes" src="https://github.com/user-attachments/assets/ff06cbb5-2bb6-4837-ac96-f52e3a82d4a5" />

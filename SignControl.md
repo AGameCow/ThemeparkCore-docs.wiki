@@ -208,7 +208,7 @@ Sign B:
 - Denied Placeholder = &cShow Running
 - **OFF-RULE: SIGN A**
 
-Situation A:
+**Situation A:**
 Sign-A = OFF & Sign-B = OFF
 
 Player is able to control both.
@@ -216,7 +216,7 @@ Player is able to control both.
 <img width="350" height="170" alt="1" src="https://github.com/user-attachments/assets/e77bd57f-1927-4c84-8389-1a1b86dc2845" />
 
 
-Situation B:
+**Situation B:**
 Sign-A = OFF & Sign-B = ON
 
 As the doors are open. The player can't turn on the show.
@@ -224,11 +224,21 @@ As the doors are open. The player can't turn on the show.
 <img width="350" height="170" alt="2" src="https://github.com/user-attachments/assets/c97666ce-9214-40e3-b8d2-effc49210eab" />
 
 
-Situation C:
+**Situation C:**
 Sign-A = ON & Sign-B = OFF
 
 As the show is running. The player can't open the doors.
 
 <img width="350" height="170" alt="3" src="https://github.com/user-attachments/assets/46c28f36-5be2-4e6a-a652-bcf1f208fc5f" />
 
+## Forced DENIED Sign
 
+You can also use another way to force a sign into its denied state. That is by creating this sign:
+
+<img width="200" height="220" alt="3" src="https://github.com/user-attachments/assets/4a98ab11-9e88-4bab-9edc-28ec99a13022" />
+
+For the creation of the sign you can simply type the first two lines: [cs] > block. If you typed that and close the sign a message will appear in chat. You can then right-click the sign that you want to force into the denied state.
+
+Why would you want this?
+- You can force deny a Dispatch sign if the next block isn't free.
+- You can force deny a Dispatch / Harnass / Gates sign if there isn't a train in the station.

@@ -29,7 +29,7 @@ Using this command will show you the contents of a player's backpack.
 
 permission: tpc.builder
 
-# Main Menu
+# Main Menu Component
 
 The main menu is the way of navigating to different components like Attractions, Achievement, Backpack and Audio.
 You can't customize the positions of the items. But you can customize the appearence.

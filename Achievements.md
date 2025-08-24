@@ -28,3 +28,11 @@ You can use _ for it. Example: &4China_Town will appear in red: China Town
 <img width="432" height="25" alt="category delete" src="https://github.com/user-attachments/assets/98f4f4a7-54ec-4990-95e9-c4012fefd1a7" />
 
 This command will grant you the ability to delete categories.
+
+## Achievements
+
+This is the guide of making the achievement itself. 
+For starts, you first have to create one under the right category name.
+Then you can customize it by adding a reward and a lore.
+
+**Please set a reward before setting the position of the achievement. **

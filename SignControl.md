@@ -47,14 +47,14 @@ This is a placeholder when the sign is inactive. You can indicate here, for exam
 You can also add text here if you want to block the sign from functioning. For example, to dispatch your ride when the safety bars are still open. This shouldn't happen, of course. Example: `&c&lRefused`.
 
 ### Rules:
-**Add rule ON/OFF:**
+### Add rule ON/OFF:
 <img width="390" height="193" alt="image" src="https://github.com/user-attachments/assets/354db745-cae2-49f6-bac9-18859c7a9498" />
 <img width="407" height="190" alt="image" src="https://github.com/user-attachments/assets/370d5e18-b24e-4e11-9d7e-17ec79c3c164" />
 
 You can now click on a different configured sign and then link its status to the observation. When you select "On," the other sign must be set to the same status as it currently is. If it's denied, the sign must be the incorrect value of what you set to allow it.
 
 ### Auto reset:
-<img width="282" height="195" alt="image" src="https://github.com/user-attachments/assets/1d54ee40-72e0-418d-a2b2-270328e7fbf8" />
+<img width="564" height="195" alt="image" src="https://github.com/user-attachments/assets/1d54ee40-72e0-418d-a2b2-270328e7fbf8" />
 
 No idea how this works..
 

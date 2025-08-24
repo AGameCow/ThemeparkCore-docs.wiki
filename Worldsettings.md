@@ -6,7 +6,8 @@ if you contact a SageMC-staffmember in Themeparks Discord.
 
 This is the list of settings loaded on start-up:
 
-       **When your themepark server starts:**
+      ## When your themepark server starts:
+       - PVP is turned off
        - world.setDifficulty(Difficulty.PEACEFUL);
        - world.setGameRule(GameRule.ANNOUNCE_ADVANCEMENTS, false);
        - world.setGameRule(GameRule.COMMAND_BLOCK_OUTPUT, false);
@@ -19,11 +20,19 @@ This is the list of settings loaded on start-up:
        - world.setGameRule(GameRule.KEEP_INVENTORY, true);
        - world.setTime(6000);
 
-       **When the player joins:**
+      ## When the player joins:
        - player.setInvulnerable(true);
        - player.setHealth(20);
        - player.setFoodLevel(20);
 
-       **When your themepark server stops**
+      ## When your themepark server stops
        - Destroyall trains
-       - Killall minecarts 
+       - Killall minecarts
+
+      entity-tracking-range:
+        players: 48
+        animals: 48
+        monsters: 48
+        misc: 128
+        display: 128
+        other: 128

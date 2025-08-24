@@ -26,7 +26,7 @@ the chat will indicate that the "setblock" location has been saved.
 <img width="476" height="246" alt="image" src="https://github.com/user-attachments/assets/3b11c8f7-316c-4423-90fc-21196b1e6e47" />
 
 ### Type:
-<img width="400" height="195" alt="image" src="https://github.com/user-attachments/assets/0aaf40c1-cf2e-4134-9832-a4d97bff2c56" />
+<img width="350" height="195" alt="image" src="https://github.com/user-attachments/assets/0aaf40c1-cf2e-4134-9832-a4d97bff2c56" />
 
 Again, no idea how this works.
 

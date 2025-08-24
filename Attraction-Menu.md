@@ -116,4 +116,5 @@ Setting a ride in maintenance will not give a message.
 Tip: Put the statuscommand in a commandblock to control you statusses with more automation.
 
 Example of statusses:
+
 <img width="736" height="72" alt="statusses" src="https://github.com/user-attachments/assets/a65739e7-0f2a-4214-8218-058834bbc858" />

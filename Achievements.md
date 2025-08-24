@@ -100,3 +100,5 @@ redstone pulse before the ride ends.
 The sign:
 
 <img width="188" height="218" alt="yes" src="https://github.com/user-attachments/assets/ff06cbb5-2bb6-4837-ac96-f52e3a82d4a5" />
+
+You can use the 4th line if your achievement name doesn't fit on the 3rd. Just use it as a overflow line.

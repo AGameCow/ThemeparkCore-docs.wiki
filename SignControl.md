@@ -17,7 +17,7 @@ This will give you something with text in your screen, no idea what, Mike needs 
 ## The management menu:
 <img width="259" height="192" alt="image" src="https://github.com/user-attachments/assets/69aa2577-c2a4-4848-8330-222501786658" />
 
-### Setblock Coords
+### Setblock Coords:
 <img width="277" height="193" alt="image" src="https://github.com/user-attachments/assets/6f7db048-e42e-415f-9b08-f87688cc36f9" />
 
 You'll now receive a message asking you to click on a block. Right-click on the block you want to control. Once you click on the block, it's connected, and 
@@ -30,17 +30,17 @@ the chat will indicate that the "setblock" location has been saved.
 Again, no idea how this works.
 
 ### Placeholders:
-**ON placeholder:**
+#### ON placeholder:
 <img width="332" height="194" alt="image" src="https://github.com/user-attachments/assets/9aca6bff-9024-4ce8-ba26-651b6ff76d47" />
 
 This is a placeholder when the sign is active. You can indicate here, for example, that something is on or. You can simply type a text using the usual Minecraft color codes. Example: `&a&lOn`.
 
-**OFF placeholder:**
+#### OFF placeholder:
 <img width="375" height="193" alt="image" src="https://github.com/user-attachments/assets/98a692c6-2672-41ed-ad8d-382a5675f438" />
 
 This is a placeholder when the sign is inactive. You can indicate here, for example, that something is off. You can simply type a text using the usual Minecraft color codes. Example: `&c&lOff`.
 
-**Denied placeholder:**
+#### Denied placeholder:
 <img width="445" height="191" alt="image" src="https://github.com/user-attachments/assets/d2213036-ff94-458c-858a-00e4d52de6b0" />
 
 You can also add text here if you want to block the sign from functioning. For example, to dispatch your ride when the safety bars are still open. This shouldn't happen, of course. Example: `&c&lRefused`.

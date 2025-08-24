@@ -15,6 +15,8 @@ You can use this command to reset a ridecounter.
 
 This is not the main way of giving a player a ridecounter.
 
+tpc.builder
+
 ## /ridecounter add (selector) (ride) (amount)
 <img width="840" height="46" alt="ridecounter add" src="https://github.com/user-attachments/assets/993cc1a2-05fa-42b0-b191-b663dc293b69" />
 
@@ -22,6 +24,8 @@ This command can be put in a command_block or can be ran by a player. This comma
 You can use this command to increase a player's ridecounter.
 
 This is also not the main way of giving a player a ridecounter.
+
+tpc.builder
 
 ## Signs
 
@@ -38,6 +42,8 @@ of the ride if it doesn't fit.
 
 Or you can do it by a redstone signal. This option is often used for flatrides. This is
 because flatrides doesnt run on a track.
+
+tpc.builder
 
 Ridecounters are shown in the attraction menu.
 

@@ -36,3 +36,8 @@ This is the list of settings loaded on start-up:
          misc: 128
          display: 128
          other: 128
+
+The world has been protected against breaking blocks.
+To allow a player to build in your themepark, the permission is:
+
+- tpc.builder

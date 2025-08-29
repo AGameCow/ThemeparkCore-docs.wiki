@@ -1,1 +1,1 @@
----[ ThemeparkCore-Docs by SageMC ]---
+---[ ThemeparkCore-Docs by TheGameCow ]---
